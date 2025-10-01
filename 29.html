@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>forms</title>
+</head>
+<body>
+    <form action="./img.html" method="get" encotype="text/plain">
+        <fieldset>
+            <legend>Applicant form</legend>
+        <label for="name">NAME:</label>
+        <input type="text" name="name" id="name" required >
+        &nbsp;&nbsp;
+        <label for="father's name">FATHER'SNAME:</label>
+        <input type="text" name="Father'sname" id="Father'sname" >
+        <label for="date of birth">Date of birth:<sup>*</sup></label>
+        <input type="date" name="date" id="date">
+        &nbsp;&nbsp;
+         <label for="Gender">Gender:<sup style="color:red";>*</sup></label>
+        <input type="radio" name="gender" id="male" value="male">
+        <label for="Male">Male</label>
+        <input type="radio" name="gender" id="Female" value="Female">
+        <label for="Female">Female</label>
+        <br><br>
+        <label for="WhatsApp number"> WhatsApp number:</label>
+        <input type="WhatsApp number" name=" WhatsApp number" id="WhatsAppnumber">
+        <br><br>
+         <label for="Aadhaar number">  number:</label>
+        <input type=" Aadhaarnumber" name=" aadhaar number" id="Aadhaarnumber" required>
+        <br><br>
+        <label for="emailid"><Email-id></label>
+        <input type="emailid" name="emailid" id="emailid" >
+        <br><br>
+        <label for="Photo">Photo:</label>
+        <input type="file" name = "photo" id="photo" multiple>
+        <br><br>
+        <input type="submit">
+        </fieldset>
+        <fieldset>
+            <legend>Address</legend>
+            <label for="address" id="addresss">Address:</label>
+            <textarea name="" id=""></textarea>
+            <br><br>
+            <select name="" id="">
+                
+                <option value=""selected disabled>-----select</option>
+                <optgroup label="Frontend">
+                    <option value="">Html</option>
+                    <option value="">css</option>
+                    <option value="">js</option>
+                    <option value="">React js</option>
+                    </optgroup>
+                    <optgroup label="Backend">
+                    <option value="">Node js</option>
+                    <option value="">.Net</option>
+                    <option value="">Express js</option>
+                </optgroup>
+            </select>
+            <br><br>
+            <input type="checkbox">Hockey</checkbox>
+            <input type="file" multiple>
+            <input type="submit">
+        </fieldset>
+    </form>
+</body>
+</html>
+
